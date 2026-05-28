@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー / Privacy Policy - おでかけチェック</title>
+  <style>
+    :root {
+      --primary: #FF8C42;
+      --secondary: #4ECDC4;
+      --bg: #FFF8F0;
+      --text: rgba(0,0,0,0.87);
+      --text-secondary: rgba(0,0,0,0.6);
+      --border: rgba(0,0,0,0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1A1A2E;
+        --text: #FFFFFF;
+        --text-secondary: rgba(255,255,255,0.75);
+        --border: rgba(255,255,255,0.15);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+                   "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 24px;
+      line-height: 1.7;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 {
+      color: var(--primary);
+      font-size: 28px;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 12px;
+      margin-top: 48px;
+    }
+    h1:first-child { margin-top: 0; }
+    h2 {
+      color: var(--primary);
+      font-size: 18px;
+      margin-top: 32px;
+    }
+    h3 {
+      font-size: 16px;
+      margin-top: 24px;
+      color: var(--text);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+    }
+    th, td {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    th { background: rgba(255,140,66,0.1); }
+    .updated {
+      color: var(--text-secondary);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 16px;
+    }
+    .lang-switch a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="#ja">日本語</a> ｜ <a href="#en">English</a>
+    </div>
+
+    <!-- ===== 日本語版 ===== -->
+    <section id="ja">
+      <h1>プライバシーポリシー</h1>
+      <p class="updated">最終更新日: 2026年5月26日</p>
+
+      <p>
+        Naname Studio（以下「当方」）は、モバイルアプリケーション「おでかけチェック」
+        （以下「本アプリ」）におけるユーザーのプライバシーを尊重し、本ポリシーに従って
+        個人情報を取り扱います。
+      </p>
+
+      <h2>1. 収集する情報</h2>
+      <table>
+        <tr>
+          <th>種類</th>
+          <th>用途</th>
+          <th>送信先</th>
+        </tr>
+        <tr>
+          <td>デバイスID（広告ID）</td>
+          <td>広告配信の最適化、フリークエンシー制御</td>
+          <td>Google AdMob</td>
+        </tr>
+        <tr>
+          <td>使用状況データ</td>
+          <td>クラッシュ分析、広告効果測定</td>
+          <td>Google AdMob</td>
+        </tr>
+        <tr>
+          <td>おおよその位置情報</td>
+          <td>天気連動アイテムの提案</td>
+          <td>OpenWeatherMap API</td>
+        </tr>
+        <tr>
+          <td>正確な位置情報（バックグラウンド含む）</td>
+          <td>
+            自宅エリアからの離脱を検知して忘れ物チェック通知を送信。
+            位置情報は <strong>端末内にのみ保存</strong> され、外部送信されません。
+          </td>
+          <td>外部送信なし</td>
+        </tr>
+        <tr>
+          <td>購入履歴</td>
+          <td>サブスクリプション状態の管理、購入復元</td>
+          <td>Apple App Store / Google Play</td>
+        </tr>
+        <tr>
+          <td>チェック履歴・テンプレート</td>
+          <td>アプリ機能（ストリーク表示、履歴閲覧）</td>
+          <td>外部送信なし（端末内 SQLite に保存）</td>
+        </tr>
+      </table>
+
+      <h2>2. データの用途</h2>
+      <ul>
+        <li>アプリ機能の提供（チェックリスト、通知、統計）</li>
+        <li>天気に応じた持ち物提案</li>
+        <li>自宅エリア離脱時のセーフティネット通知</li>
+        <li>広告配信およびその最適化</li>
+        <li>サブスクリプション状態の確認</li>
+      </ul>
+
+      <h2>3. 第三者への提供</h2>
+      <p>本アプリは以下のサードパーティサービスを使用します:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob</strong> — 広告配信
+          （<a href="https://policies.google.com/privacy">プライバシーポリシー</a>）
+        </li>
+        <li>
+          <strong>OpenWeatherMap</strong> — 天気情報の取得
+          （<a href="https://openweather.co.uk/privacy-policy">プライバシーポリシー</a>）
+        </li>
+        <li>
+          <strong>Apple App Store / Google Play</strong> — 課金処理
+        </li>
+      </ul>
+      <p>上記以外の第三者にユーザー情報を販売・共有することはありません。</p>
+
+      <h2>4. データの保存・削除</h2>
+      <p>
+        チェック履歴・テンプレート・自宅ロケーション等のユーザーデータは、
+        端末内の SQLite データベースおよび SharedPreferences にのみ保存されます。
+        ユーザーは設定画面の「全データを削除」からいつでも全データを削除できます。
+        アプリをアンインストールすると、端末上のすべてのデータは削除されます。
+      </p>
+
+      <h2>5. 位置情報の取り扱い</h2>
+      <p>
+        本アプリは以下の目的で位置情報を使用します:
+      </p>
+      <ul>
+        <li>
+          <strong>天気連動アイテム</strong>: おおよその位置情報を OpenWeatherMap API
+          に送信して、現在地の天気を取得します。位置情報は送信時のみ使用し、保存しません。
+        </li>
+        <li>
+          <strong>自宅エリア離脱検知</strong>: ユーザーが設定した自宅座標と現在位置を
+          端末内で比較し、自宅エリア外に出た時にローカル通知を発火します。
+          位置情報は外部送信されず、端末内のみで完結します。
+        </li>
+      </ul>
+      <p>
+        ユーザーは OS の設定からいつでも位置情報の許可を取り消せます。
+        取り消し後も本アプリのコア機能（チェックリスト、通知）は引き続き使用できます。
+      </p>
+
+      <h2>6. 子供のプライバシー</h2>
+      <p>
+        本アプリは 4 歳以上を対象とし、特定の年齢層を意図的にターゲティングしません。
+        13 歳未満のユーザーから意図的に個人情報を収集することはありません。
+      </p>
+
+      <h2>7. ポリシーの変更</h2>
+      <p>
+        本ポリシーは予告なく変更されることがあります。重要な変更があった場合は、
+        アプリ内またはこのページで通知します。
+      </p>
+
+      <h2>8. お問い合わせ</h2>
+      <p>
+        本ポリシーに関するお問い合わせは
+        <a href="https://github.com/naname0109/odekakecheck-legal/issues">GitHub Issues</a>
+        までお願いします。
+      </p>
+    </section>
+
+    <!-- ===== 英語版 ===== -->
+    <section id="en">
+      <h1>Privacy Policy (English)</h1>
+      <p class="updated">Last updated: May 26, 2026</p>
+
+      <p>
+        Naname Studio ("we") respects user privacy in the mobile application
+        "OdekakeCheck" ("the App") and handles personal information in
+        accordance with this policy.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <table>
+        <tr>
+          <th>Type</th>
+          <th>Purpose</th>
+          <th>Destination</th>
+        </tr>
+        <tr>
+          <td>Device ID (Ad ID)</td>
+          <td>Ad targeting, frequency capping</td>
+          <td>Google AdMob</td>
+        </tr>
+        <tr>
+          <td>Usage data</td>
+          <td>Crash analytics, ad performance</td>
+          <td>Google AdMob</td>
+        </tr>
+        <tr>
+          <td>Approximate location</td>
+          <td>Weather-linked item suggestions</td>
+          <td>OpenWeatherMap API</td>
+        </tr>
+        <tr>
+          <td>Precise location (incl. background)</td>
+          <td>
+            Detect leaving home area to send check reminder. Stored
+            <strong>only on the device</strong>, never sent externally.
+          </td>
+          <td>Not sent externally</td>
+        </tr>
+        <tr>
+          <td>Purchase history</td>
+          <td>Subscription management, restore purchases</td>
+          <td>Apple App Store / Google Play</td>
+        </tr>
+        <tr>
+          <td>Check history, templates</td>
+          <td>App features (streaks, history view)</td>
+          <td>Stored only on device (SQLite)</td>
+        </tr>
+      </table>
+
+      <h2>2. How We Use Data</h2>
+      <ul>
+        <li>Providing app features (checklist, notifications, stats)</li>
+        <li>Weather-based item suggestions</li>
+        <li>Safety-net notification when leaving home area</li>
+        <li>Ad delivery and optimization</li>
+        <li>Subscription state verification</li>
+      </ul>
+
+      <h2>3. Third Parties</h2>
+      <ul>
+        <li>
+          <strong>Google AdMob</strong> — ad delivery
+          (<a href="https://policies.google.com/privacy">Privacy Policy</a>)
+        </li>
+        <li>
+          <strong>OpenWeatherMap</strong> — weather data
+          (<a href="https://openweather.co.uk/privacy-policy">Privacy Policy</a>)
+        </li>
+        <li>
+          <strong>Apple App Store / Google Play</strong> — payment processing
+        </li>
+      </ul>
+      <p>We do not sell or share user information with any other third parties.</p>
+
+      <h2>4. Data Retention and Deletion</h2>
+      <p>
+        Check history, templates, home location and other user data are stored
+        only in the device's SQLite database and SharedPreferences. Users can
+        delete all data anytime via Settings → "Erase all data". Uninstalling
+        the app removes all on-device data.
+      </p>
+
+      <h2>5. Location Handling</h2>
+      <ul>
+        <li>
+          <strong>Weather-linked items</strong>: Approximate location is sent to
+          OpenWeatherMap API only at request time and is not retained.
+        </li>
+        <li>
+          <strong>Leaving-home detection</strong>: The configured home
+          coordinates and the current position are compared on-device. Location
+          data is never sent externally.
+        </li>
+      </ul>
+      <p>
+        Users can revoke location permission anytime via OS settings; the app's
+        core features (checklist, notifications) remain available.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        The app is rated for ages 4+ and does not intentionally target any
+        specific age group. We do not knowingly collect personal information
+        from users under 13.
+      </p>
+
+      <h2>7. Policy Changes</h2>
+      <p>
+        This policy may change without prior notice. Significant changes will be
+        announced in-app or on this page.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        For inquiries about this policy, please use
+        <a href="https://github.com/naname0109/odekakecheck-legal/issues">GitHub Issues</a>.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Naname Studio.
+      &nbsp;|&nbsp; <a href="terms.html">利用規約 / Terms</a>
+    </footer>
+  </div>
+</body>
+</html>

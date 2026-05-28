@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>おでかけチェック / OdekakeCheck</title>
+  <style>
+    :root {
+      --bg: #FFF8F0;
+      --card: #FFFFFF;
+      --accent: #FF8C42;
+      --teal: #4ECDC4;
+      --text: #28283C;
+      --muted: #5A5A6E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+        "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: var(--card);
+      max-width: 560px;
+      width: 100%;
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: 0 12px 40px rgba(255, 140, 66, 0.18);
+      text-align: center;
+    }
+    .emoji { font-size: 56px; line-height: 1; }
+    h1 { margin: 16px 0 4px; font-size: 28px; }
+    .sub { color: var(--muted); margin: 0 0 28px; font-size: 15px; }
+    .links { display: flex; flex-direction: column; gap: 12px; }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 16px;
+      color: #FFFFFF;
+      background: var(--accent);
+      transition: opacity 0.15s ease;
+    }
+    a.btn.secondary { background: var(--teal); }
+    a.btn:hover { opacity: 0.88; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="emoji">🎒</div>
+    <h1>おでかけチェック</h1>
+    <p class="sub">毎日の外出前に持ち物をチェックする忘れ物防止アプリ<br>
+      A daily pre-departure checklist app</p>
+    <nav class="links">
+      <a class="btn" href="privacy_policy.html">プライバシーポリシー / Privacy Policy</a>
+      <a class="btn secondary" href="terms.html">利用規約 / Terms of Service</a>
+    </nav>
+    <footer>
+      お問い合わせ / Contact:
+      <a href="https://github.com/naname0109/odekakecheck-legal/issues">GitHub Issues</a>
+    </footer>
+  </main>
+</body>
+</html>
